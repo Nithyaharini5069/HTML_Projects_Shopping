@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>shopping</title>
+    <style>
+        body{
+            background-color:gray;
+        }
+        .outer{
+            background-color: greenyellow;
+            width:1020px;
+            height:600px;
+            margin-left: 100px;
+            margin-top: 100px;
+        }
+        .outer,.shirt,.design,img,.inn,.clr,.des{
+            position: relative;
+        }
+        .shirt,.design{
+             background-color: lightseagreen;
+             width:400px;
+             height:500px;
+        }
+        img{
+            width:100px;
+            height:150px;
+            top:70px;
+            left: 30px;
+            border: 3px solid black;
+        }
+        .clr,.des{
+            display:flex;
+            flex-direction: row;
+            gap: 10px;
+            margin-top:10px;
+        }
+        .inn{
+            background-color: aliceblue;
+            width:100px;height: 100px;
+            position:absolute;
+            top:200px;
+            left:130px;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+    <div class="shirt" style=" bottom:10px; top:50px;left: 100px;">
+        <img src="#" style="width:300px; height:300px;display:none;"/>
+        <img src="#" class="inn" style="display: none;"/>
+    </div>
+    <div class="design" style=" bottom:460px; left: 550px;">
+    <div class="clr">
+    <img src="./white.jpg" class="shift"/>
+    <img src="./blc.jpg" class="shift"/>
+   <img src="./yellow.jpg" class="shift"/></div>
+    <div class="des">
+    <img src="./design1.jpg" class="logo"/>
+    <img src="./design2.jpg" class="logo"/>
+    <img src="./design3.jpg" class="logo"/></div>
+    </div>
+    <script>
+      /*  let img=document.querySelectorAll("img");
+        let div=document.querySelectorAll("div");
+        for(let i=0;i<img.length;i++){
+        img[i].addEventListener("click",function(){
+            alert("hi")
+        let arr=["./white.jpg","./blc.jpg","./yellow.jpg"];
+        if(i>=2 && i<=4){ 
+                img[0].style.display="block";
+                img[0].src=arr[i-2];}
+        let arr1=["./design1.jpg","./design2.jpg","./design3.jpg"];
+         if(i>=5 && i<=7){ 
+                img[1].style.display="block";
+                img[1].src=arr1[i-5];  }
+        });
+        }*/
+  
+
+        let img=document.querySelectorAll("img");
+        let div=document.querySelectorAll("div");
+        for(let i in img){
+        img[i].addEventListener("click",function(){
+        let arr=["./white.jpg","./blc.jpg","./yellow.jpg"];
+        if(i>=2 && i<=4){ 
+                img[0].style.display="block";
+                img[0].src=arr[i-2];}
+        let arr1=["./design1.jpg","./design2.jpg","./design3.jpg"];
+         if(i>=5 && i<=7){ 
+                img[1].style.display="block";
+                img[1].src=arr1[i-5];  }
+        });
+        }
+        
+    </script>
+</div>
+</body>
+</html>
